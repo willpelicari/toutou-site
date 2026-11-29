@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://toutou.wiltonpelicari.com/sitemap.xml
