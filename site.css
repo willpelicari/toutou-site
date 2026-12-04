@@ -195,10 +195,11 @@ section { padding: 72px 0; }
 .faq details p { padding-bottom: 18px; color: var(--muted); }
 
 .vet { display: flex; gap: 20px; align-items: center; background: var(--surface-2); border-radius: var(--radius); padding: 24px; }
-.vet img { width: 96px; flex: none; }
+.vet-pets { flex: none; display: flex; flex-direction: column; gap: 6px; }
+.vet img { width: 96px; }
 .vet p { color: var(--muted); }
 .vet strong { color: var(--text); }
-@media (max-width: 560px) { .vet { flex-direction: column; text-align: center; } }
+@media (max-width: 560px) { .vet { flex-direction: column; text-align: center; } .vet-pets { flex-direction: row; } }
 
 /* Final CTA */
 .final { background: var(--brand); color: var(--on-brand); text-align: center; }
