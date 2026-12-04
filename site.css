@@ -88,10 +88,12 @@ p { margin: 0; }
 .hero-art { position: relative; align-self: end; display: flex; justify-content: center; }
 .hero-art .phone { width: min(300px, 70vw); margin-bottom: -90px; }
 .hero-art .mascot { position: absolute; right: calc(50% + 95px); bottom: 24px; width: 150px; height: auto; z-index: 1; filter: drop-shadow(0 10px 18px rgba(0, 0, 0, 0.3)); }
+.hero-art .mascot-mia { right: auto; left: calc(50% + 40px); }
 .hero-pad { height: 120px; background: var(--bg); }
 @media (max-width: 860px) {
   .hero .wrap { grid-template-columns: 1fr; padding-top: 32px; }
   .hero-art .mascot { width: 96px; right: calc(50% + 70px); bottom: 16px; }
+  .hero-art .mascot-mia { right: auto; left: calc(50% + 50px); }
   .hero-pad { height: 32px; }
 }
 
@@ -144,6 +146,12 @@ section { padding: 72px 0; }
 .card .ico { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; color: #fff; margin-bottom: 14px; }
 .card .ico svg { width: 24px; height: 24px; }
 .card p { margin-top: 8px; color: var(--muted); }
+
+/* Max or Mia */
+.mascots { padding-top: 24px; text-align: center; }
+.mascots picture img { width: min(560px, 100%); margin: 0 auto 28px; }
+.mascots h2 { margin: 0 auto; max-width: 18em; }
+.mascots .wrap > p:last-child { margin: 14px auto 0; max-width: 36em; color: var(--muted); font-size: 19px; }
 
 /* Closed test */
 .test { background: var(--surface); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
