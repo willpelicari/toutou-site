@@ -7,9 +7,10 @@
 <title>Privacy and terms · Toutou</title>
 <meta name="description" content="Privacy policy, account deletion and terms of use for Toutou, the routine and health app for dogs and cats.">
 <link rel="canonical" href="https://toutou.wiltonpelicari.com/en/privacy/">
-<link rel="alternate" hreflang="pt-BR" href="https://toutou.wiltonpelicari.com/privacy/">
+<link rel="alternate" hreflang="fr-CA" href="https://toutou.wiltonpelicari.com/fr/privacy/">
 <link rel="alternate" hreflang="en" href="https://toutou.wiltonpelicari.com/en/privacy/">
-<link rel="alternate" hreflang="x-default" href="https://toutou.wiltonpelicari.com/privacy/">
+<link rel="alternate" hreflang="pt-BR" href="https://toutou.wiltonpelicari.com/privacy/">
+<link rel="alternate" hreflang="x-default" href="https://toutou.wiltonpelicari.com/fr/privacy/">
 <meta property="og:site_name" content="Toutou">
 <meta property="og:title" content="Privacy and terms · Toutou">
 <meta property="og:image" content="https://toutou.wiltonpelicari.com/img/og.jpg">
@@ -28,46 +29,74 @@
     <nav aria-label="Main">
       <a class="hide-sm" href="/en/">Home</a>
       <a class="hide-sm" href="/en/#testing">Closed testing</a>
+      <a class="lang" href="/fr/privacy/" hreflang="fr-CA" lang="fr-CA">Français</a>
       <a class="lang" href="/privacy/" hreflang="pt-BR" lang="pt-BR">Português</a>
     </nav>
   </div>
 </header>
 <main class="doc">
 <h1>Privacy and terms</h1>
-<p class="updated">Updated November 30, 2026</p>
+<p class="updated">Updated December 5, 2026</p>
 <nav class="toc" aria-label="On this page">
   <a href="#privacy">Privacy policy</a>
+  <a href="#rights">Your rights</a>
   <a href="#delete-account">Delete account</a>
   <a href="#terms">Terms of use</a>
+  <a href="/fr/privacy/" lang="fr-CA">Français</a>
   <a href="/privacy/" lang="pt-BR">Português</a>
 </nav>
 
-<section id="en">
+<section>
 <h2 id="privacy">Privacy policy</h2>
-<p>Toutou keeps your pets’ data (profile, weight, meals, vaccines, walks, photos and notes) <strong>on your device</strong>. We don’t sell your data.</p>
+<p>Toutou keeps your pets’ data (profile, weight, meals, vaccines, walks, photos and notes) <strong>on your device</strong>. The app works without an account and offline. We don’t sell your data or use it for personalized advertising.</p>
+
+<h3>What we collect, why and with whom</h3>
 <ul>
-  <li><strong>Account and sharing (optional):</strong> if you sign in with Google or Apple to share a pet with someone, we store your name, your email and the shared pet’s data on our server, only to make sharing work. You can delete your account in the app, which deletes this data.</li>
-  <li><strong>Location:</strong> used only during a walk you start, to measure distance and draw the map. The route stays on your device or, if the pet is shared, is synced with the people you invited.</li>
-  <li><strong>Analytics and crashes:</strong> we use Firebase, by Google, for anonymous usage statistics and crash reports. You can turn them off in Settings → Privacy.</li>
-  <li><strong>Ads:</strong> users who haven’t removed ads see non-personalized Google AdMob ads, which may use device identifiers according to the permission you give.</li>
-  <li><strong>Purchases:</strong> purchases to remove ads are handled by the App Store or Google Play and verified by RevenueCat. We never receive card details.</li>
-  <li><strong>Where it is stored:</strong> our server is in São Paulo, Brazil. Firebase, AdMob and RevenueCat may process data in the United States and other countries, under those services’ own contractual safeguards.</li>
-  <li><strong>How long:</strong> account data and shared pets are kept while the account exists and are deleted when you delete it.</li>
-  <li><strong>Children:</strong> Toutou is not directed at children under 13 and does not knowingly collect their data.</li>
+  <li><strong>Account and sharing (optional):</strong> if you create an account with Google, Apple or an email address to share a pet, we keep your name, your email and the shared pet’s data on our server, only so sharing works. Sign-in goes through Firebase Authentication (Google). The server also keeps your device’s notification token to tell you about updates to shared pets.</li>
+  <li><strong>Location:</strong> used only during a walk you start, to measure the distance and draw the map. The route stays on the device or, if the pet is shared, is synced with the people you invited.</li>
+  <li><strong>Vet address:</strong> if you type it, it’s sent to the system’s map service (Apple on iPhone, Google on Android) to find the place. The pin you pick stays on the device.</li>
+  <li><strong>Usage stats and crashes:</strong> <strong>off by default.</strong> If you turn them on (on the last welcome screen or in Settings → Privacy), Firebase Analytics, Crashlytics and Performance Monitoring (Google) receive usage events, crash reports and performance data tied to an install ID, not to your name. They never include your pets’ data or an advertising ID. You can turn them off at any time.</li>
+  <li><strong>Ads:</strong> if you haven’t removed ads, you see non-personalized ads from Google AdMob. Even so, AdMob receives the IP address (which shows an approximate region) and device identifiers (such as the advertising ID on Android) to show and count ads and fight fraud. The app doesn’t ask for tracking permission on iPhone. Where the law requires it, ad privacy options are in Settings → Privacy. On Android you can delete the advertising ID in the device settings. To stop seeing ads, there’s the “Remove ads” option.</li>
+  <li><strong>Purchases:</strong> purchases to remove ads are processed by the App Store or Google Play and verified by RevenueCat. We never receive card data.</li>
 </ul>
-<p>To access, correct or delete your data, under Canadian law or Brazil’s LGPD, email <a href="mailto:support@wiltonpelicari.com?subject=Toutou">support@wiltonpelicari.com</a>. The person in charge of protecting personal information is Wilton Pelicari, at the same address.</p>
+
+<h3>Where the data goes</h3>
+<p>Your personal information leaves Québec and Canada: our server is in São Paulo, Brazil (Fly.io), and Firebase, AdMob and RevenueCat may process it in the United States and other countries, under the protections in those services’ contracts. The laws of those countries may protect it differently than Québec law does.</p>
+
+<h3>How long</h3>
+<ul>
+  <li>Account and shared-pet data is kept while the account exists and deleted when you delete it. Server backups are erased within about 30 days.</li>
+  <li>Stats and crash reports follow Firebase’s retention periods.</li>
+</ul>
+
+<h3>Children</h3>
+<p>Toutou isn’t meant for children under 13, or under 14 in Québec, and doesn’t knowingly collect their data.</p>
+
+<h3>Person in charge and governance</h3>
+<p>The person in charge of protecting personal information is Wilton Pelicari, who develops Toutou, at <a href="mailto:support@wiltonpelicari.com?subject=Toutou">support@wiltonpelicari.com</a>.</p>
+<ul>
+  <li>Only the person in charge can access the server and the services’ consoles, with protected sign-in.</li>
+  <li>Data is kept and deleted as described above.</li>
+  <li>Requests and complaints sent by email are answered within 30 days.</li>
+  <li>Privacy incidents are logged in a register. If there’s a risk of serious harm, we notify the people affected and Québec’s Commission d’accès à l’information.</li>
+</ul>
+
+<h2 id="rights">Your rights</h2>
+<p>You can ask to access your information, have it corrected or deleted, and withdraw your consent (turn off stats, delete the account). You can also get it in a structured, commonly used format: device data exports as JSON in Settings → Backup → Export backup, and server data is sent to you as JSON on request. Write to <a href="mailto:support@wiltonpelicari.com?subject=Toutou">support@wiltonpelicari.com</a>; we answer within 30 days.</p>
+<p>If you’re not satisfied with our answer, you can complain to Québec’s <a href="https://www.cai.gouv.qc.ca/">Commission d’accès à l’information</a>, the <a href="https://www.priv.gc.ca/en/">Office of the Privacy Commissioner of Canada</a> or, in Brazil, the <a href="https://www.gov.br/anpd/">ANPD</a>.</p>
 
 <h2 id="delete-account">Delete account</h2>
-<p>In Toutou, open <strong>Settings → Account → Delete account</strong> and confirm. Your account (name and email) and the pets you shared are deleted from our server right away.</p>
-<p>Data stored on your device is not deleted; uninstall the app to remove it. If you no longer have the app, email <a href="mailto:support@wiltonpelicari.com?subject=Toutou%20-%20delete%20account">support@wiltonpelicari.com</a> and your data will be deleted within 30 days.</p>
+<p>In Toutou, open <strong>Settings → Account → Delete account</strong> and confirm. Your account (name and email) and the pets you shared are deleted from our server right away, and from backups within about 30 days.</p>
+<p>Data kept on the device isn’t deleted; to remove it, uninstall the app. If you no longer have the app, ask for deletion by email at <a href="mailto:support@wiltonpelicari.com?subject=Toutou%20-%20delete%20account">support@wiltonpelicari.com</a>, and the data will be deleted within 30 days.</p>
 
 <h2 id="terms">Terms of use</h2>
 <ul>
-  <li>Toutou helps you organize your pet’s routine, but <strong>it does not replace a veterinarian</strong>. Calorie, exercise and weight figures are estimates.</li>
-  <li>The app is provided “as is”, without warranties. Keep backups of your data.</li>
-  <li>The monthly no-ads subscription renews automatically and can be cancelled in App Store or Google Play settings. The 30-day pass does not renew.</li>
+  <li>Toutou helps organize your pet’s routine, but <strong>doesn’t replace the vet</strong>. Calorie, exercise and weight calculations are estimates.</li>
+  <li>The app is provided as is, with no warranties beyond those required by law. Nothing in these terms limits the rights the law gives you, including Québec’s Consumer Protection Act. Back up your data.</li>
+  <li>The monthly no-ads subscription renews automatically. You can cancel it at any time in App Store or Google Play settings, or from the app: Settings → Remove ads → Manage subscription. The 30-day pass doesn’t renew.</li>
   <li>On iPhone, Apple’s <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">standard license agreement</a> also applies.</li>
-  <li>These terms may change; the date at the top of the page shows the current version.</li>
+  <li>The French version of these terms and this policy is the reference version; the English and Portuguese versions are translations.</li>
+  <li>These terms may change; the date at the top of the page shows the version in force.</li>
 </ul>
 </section>
 </main>
@@ -77,6 +106,7 @@
     <nav aria-label="Footer">
       <a href="/en/support/">Support</a>
       <a href="/en/privacy/">Privacy and terms</a>
+      <a href="/fr/privacy/" hreflang="fr-CA" lang="fr-CA">Français</a>
       <a href="/privacy/" hreflang="pt-BR" lang="pt-BR">Português</a>
     </nav>
   </div>
