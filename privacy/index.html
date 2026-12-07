@@ -1,18 +1,39 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="fr-CA">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tutu</title>
+<title>Toutou</title>
 <meta name="robots" content="noindex">
-<link rel="canonical" href="https://tutu.wiltonpelicari.com/privacy/">
+<link rel="alternate" hreflang="fr-CA" href="https://toutou.wiltonpelicari.com/fr/privacy/">
+<link rel="alternate" hreflang="en" href="https://toutou.wiltonpelicari.com/en/privacy/">
+<link rel="alternate" hreflang="pt-BR" href="https://tutu.wiltonpelicari.com/privacy/">
+<link rel="alternate" hreflang="x-default" href="https://toutou.wiltonpelicari.com/fr/privacy/">
 <script>
-  // The Portuguese pages moved to tutu.wiltonpelicari.com; keep the anchor (#termos, #excluir-conta).
-  location.replace('https://tutu.wiltonpelicari.com/privacy/' + location.hash)
+  // Old address (app build 11, Google Play's single privacy URL): send each visitor to the
+  // page in their language. Portuguese lives on tutu.wiltonpelicari.com. Anchors are mapped
+  // between languages (#termos, #terms, #conditions…).
+  ;(function () {
+    var lang = ((navigator.languages && navigator.languages[0]) || navigator.language || '').toLowerCase()
+    var to = lang.indexOf('pt') === 0 ? 'pt' : lang.indexOf('en') === 0 ? 'en' : 'fr'
+    var base = { pt: 'https://tutu.wiltonpelicari.com/privacy/', en: '/en/privacy/', fr: '/fr/privacy/' }[to]
+    var anchors = [
+      { pt: 'privacidade', en: 'privacy', fr: 'confidentialite' },
+      { pt: 'direitos', en: 'rights', fr: 'droits' },
+      { pt: 'excluir-conta', en: 'delete-account', fr: 'supprimer-compte' },
+      { pt: 'termos', en: 'terms', fr: 'conditions' }
+    ]
+    var hash = location.hash.slice(1)
+    for (var i = 0; i < anchors.length; i++) {
+      var a = anchors[i]
+      if (hash === a.pt || hash === a.en || hash === a.fr) { hash = a[to]; break }
+    }
+    location.replace(base + (hash ? '#' + hash : ''))
+  })()
 </script>
-<noscript><meta http-equiv="refresh" content="0; url=https://tutu.wiltonpelicari.com/privacy/"></noscript>
+<noscript><meta http-equiv="refresh" content="0; url=/fr/privacy/"></noscript>
 </head>
 <body>
-<p>Esta página mudou para <a href="https://tutu.wiltonpelicari.com/privacy/">tutu.wiltonpelicari.com/privacy/</a>.</p>
+<p><a href="/fr/privacy/" lang="fr-CA">Français</a> · <a href="/en/privacy/" lang="en">English</a> · <a href="https://tutu.wiltonpelicari.com/privacy/" lang="pt-BR">Português</a></p>
 </body>
 </html>
