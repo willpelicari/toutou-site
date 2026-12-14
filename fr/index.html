@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script src="/analytics.js?v=1"></script>
-<title>Toutou · La routine et la santé de ton animal au même endroit</title>
-<meta name="description" content="Note en quelques secondes les promenades, les repas, les pipis et les cacas, les médicaments, les vaccins et le poids de ton chien ou de ton chat. Toutou fonctionne sans Internet et est en test fermé sur Android et iPhone.">
+<title>Toutou · Tout ce dont ton animal a besoin, dans une seule app</title>
+<meta name="description" content="Plus de 50 fonctions pour la routine et la santé de ton chien ou de ton chat : promenades avec GPS, calories, médicaments, vaccins, poids, visites chez le vétérinaire et garde partagée. Sans publicité et sans Internet.">
 <link rel="canonical" href="https://toutou.wiltonpelicari.com/fr/">
 <link rel="alternate" hreflang="fr-CA" href="https://toutou.wiltonpelicari.com/fr/">
 <link rel="alternate" hreflang="en" href="https://toutou.wiltonpelicari.com/en/">
@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Toutou">
 <meta property="og:title" content="Toutou · Soins des animaux">
-<meta property="og:description" content="Promenades avec carte, repas et calories, médicaments, vaccins et poids : la routine de ton animal organisée au même endroit.">
+<meta property="og:description" content="Plus de 50 fonctions pour la routine et la santé de ton chien ou de ton chat : promenades avec GPS, calories, médicaments, vaccins, poids, visites chez le vétérinaire et garde partagée. Sans publicité et sans Internet.">
 <meta property="og:url" content="https://toutou.wiltonpelicari.com/fr/">
 <meta property="og:image" content="https://toutou.wiltonpelicari.com/img/og.jpg">
 <meta property="og:image:width" content="1024">
@@ -32,9 +32,11 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap">
 <link rel="stylesheet" href="/site.css?v=7">
+<link rel="stylesheet" href="/home.css?v=1">
+<script src="/home.js?v=1" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://toutou.wiltonpelicari.com/#website","name":"Toutou","url":"https://toutou.wiltonpelicari.com/","inLanguage":["fr-CA","en"],"publisher":{"@id":"https://toutou.wiltonpelicari.com/#publisher"}},{"@type":"Person","@id":"https://toutou.wiltonpelicari.com/#publisher","name":"Wilton Pelicari","url":"https://www.wiltonpelicari.com/"},{"@type":"MobileApplication","name":"Toutou","alternateName":"Toutou : Soins des animaux","operatingSystem":"Android, iOS","applicationCategory":"LifestyleApplication","inLanguage":["fr-CA","en"],"image":"https://toutou.wiltonpelicari.com/icon.png","offers":{"@type":"Offer","price":"0","priceCurrency":"CAD"},"author":{"@id":"https://toutou.wiltonpelicari.com/#publisher"}}]}</script>
 </head>
-<body>
+<body class="home">
 <a class="skip" href="#conteudo">Aller au contenu</a>
 
 <header class="top">
@@ -56,10 +58,11 @@
 <div class="hero">
   <div class="wrap">
     <div>
-      <h1>La routine et la santé de ton animal, au même endroit<span class="smile">.</span></h1>
-      <p class="lead">Promenades avec carte, repas et calories, pipis et cacas, médicaments, vaccins et poids. Note tout d’un geste et vois, jour après jour, comment va ton chien ou ton chat.</p>
+      <p class="count"><b>50+</b> fonctions pour chiens et chats</p>
+      <h1>Tout ce dont ton animal a besoin, <span class="smile">dans une seule app</span>.</h1>
+      <p class="lead">Repas et calories, promenades avec carte, médicaments, vaccins, poids, visites chez le vétérinaire et même le bain et la coupe. Tu notes d’un geste, et Toutou se charge de se souvenir, de compter et de te prévenir.</p>
       <div class="ctas">
-        <a class="btn btn-primary" href="#testing">
+        <a class="btn btn-primary" href="#android">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.6 2.2a1.5 1.5 0 0 0-.6 1.2v17.2a1.5 1.5 0 0 0 .6 1.2l9.6-9.8-9.6-9.8Zm10.9 8.5 2.9-3L6.3.9l9.2 9.8Zm4.4-2.4-3.4 3.7 3.4 3.7 2.6-1.5a1.5 1.5 0 0 0 0-2.5l-2.6-1.4ZM6.3 23.1l12.1-6.8-2.9-3-9.2 9.8Z"/></svg>
           <span class="two">Essayer la bêta<small>Android · Google Play</small></span>
         </a>
@@ -68,7 +71,7 @@
           <span class="two">Essayer la bêta<small>iPhone · TestFlight</small></span>
         </a>
       </div>
-      <p class="note">Gratuit, pour chiens et chats. Fonctionne sans Internet et sans inscription.</p>
+      <ul class="chips"><li>Aucune publicité</li><li>Fonctionne sans Internet</li><li>Sans inscription</li><li>Notes gratuites pour toujours</li></ul>
     </div>
     <div class="hero-art">
       <div class="phone"><img src="/img/fr/home.webp" alt="L’écran d’accueil de Toutou avec les calories du jour, les minutes d’exercice, le médicament déjà donné et les boutons d’ajout rapide" width="598" height="1300" fetchpriority="high"></div>
@@ -79,23 +82,98 @@
 </div>
 <div class="hero-pad" aria-hidden="true"></div>
 
-<section id="features">
+<section id="features" style="padding-top:48px">
+  <div class="wrap">
+    <div class="wall-top">
+      <div class="section-head">
+        <p class="eyebrow">Fonctions</p>
+        <h2>Cherche tant que tu veux : tout y est.</h2>
+        <p>Touche une fonction pour voir ce qu’elle fait.</p>
+      </div>
+      <div class="tally">
+        <div><b>58</b><span>fonctions</span></div>
+        <div class="t-free"><b>41</b><span>gratuites</span></div>
+        <div class="t-plus"><b>17</b><span>dans Toutou+</span></div>
+      </div>
+    </div>
+    <div class="filters" id="filters" role="toolbar" aria-label="Filtrer les fonctions" hidden><button type="button" data-cat="all" aria-pressed="true">Toutes<span>58</span></button><button type="button" data-cat="rotina" aria-pressed="false">🗓️ Routine<span>12</span></button><button type="button" data-cat="comida" aria-pressed="false">🍽️ Alimentation et poids<span>10</span></button><button type="button" data-cat="passeio" aria-pressed="false">🦮 Promenades<span>8</span></button><button type="button" data-cat="saude" aria-pressed="false">🩺 Santé<span>17</span></button><button type="button" data-cat="familia" aria-pressed="false">👨‍👩‍👧 Famille<span>3</span></button><button type="button" data-cat="petshop" aria-pressed="false">🛁 Toilettage<span>2</span></button><button type="button" data-cat="extras" aria-pressed="false">✨ Et plus<span>6</span></button></div>
+    <div class="tiles" id="tiles">
+      <button class="tile" type="button" data-cat="rotina" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#dff3ef" aria-hidden="true">👆</span><span class="nm">Note en un geste</span></span><span class="ftag free">Gratuit</span><span class="ds">Repas, eau, pipi, caca, médicament, gâterie, sommeil, jeu et litière, avec une annulation tout de suite après.</span></button>
+      <button class="tile" type="button" data-cat="rotina" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#dff3ef" aria-hidden="true">📖</span><span class="nm">Journal du jour</span></span><span class="ftag free">Gratuit</span><span class="ds">Chaque journée en ligne du temps, avec des filtres et un calendrier pour revenir à n’importe quelle date.</span></button>
+      <button class="tile" type="button" data-cat="rotina" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#dff3ef" aria-hidden="true">🧩</span><span class="nm">Un accueil à ton goût</span></span><span class="ftag free">Gratuit</span><span class="ds">Des cartes que tu actives, désactives et replaces : calories, exercice, médicaments, vaccins, la semaine et plus.</span></button>
+      <button class="tile" type="button" data-cat="rotina" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#dff3ef" aria-hidden="true">⏰</span><span class="nm">Rappels</span></span><span class="ftag free">Gratuit</span><span class="ds">Pour les repas, les médicaments, les promenades et les soins, à l’heure que tu choisis.</span></button>
+      <button class="tile" type="button" data-cat="rotina" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#dff3ef" aria-hidden="true">📱</span><span class="nm">Widgets</span></span><span class="ftag free">Gratuit</span><span class="ds">La journée de ton animal sur l’écran d’accueil, sans ouvrir l’app.</span></button>
+      <button class="tile" type="button" data-cat="rotina" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#dff3ef" aria-hidden="true">🎙️</span><span class="nm">Siri et raccourcis</span></span><span class="ftag free">Gratuit</span><span class="ds">Note un pipi ou un repas en le demandant, ou avec le bouton Action.</span></button>
+      <button class="tile" type="button" data-cat="rotina" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#dff3ef" aria-hidden="true">🔥</span><span class="nm">Série</span></span><span class="ftag free">Gratuit</span><span class="ds">Combien de jours de suite tu as noté, pour garder le rythme.</span></button>
+      <button class="tile" type="button" data-cat="rotina" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#dff3ef" aria-hidden="true">🔔</span><span class="nm">Boîte des avis</span></span><span class="ftag free">Gratuit</span><span class="ds">Tout ce que Toutou et la famille t’ont signalé, au même endroit.</span></button>
+      <button class="tile" type="button" data-cat="rotina" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#dff3ef" aria-hidden="true">🐾</span><span class="nm">Plusieurs animaux</span></span><span class="ftag free">Gratuit</span><span class="ds">Autant d’animaux que tu en as, avec un accueil pour tous ou un pour chacun.</span></button>
+      <button class="tile" type="button" data-cat="rotina" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#dff3ef" aria-hidden="true">📅</span><span class="nm">Résumé de la semaine</span></span><span class="ftag free">Gratuit</span><span class="ds">Comment s’est passée la semaine côté repas, promenades et besoins.</span></button>
+      <button class="tile" type="button" data-cat="rotina" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#dff3ef" aria-hidden="true">🔮</span><span class="nm">Prévisions et habitudes</span></span><span class="ftag plus">Toutou+</span><span class="ds">Toutou apprend la routine et prévoit le prochain repas, la prochaine promenade et le prochain pipi.</span></button>
+      <button class="tile" type="button" data-cat="rotina" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#dff3ef" aria-hidden="true">📈</span><span class="nm">Tendances</span></span><span class="ftag plus">Toutou+</span><span class="ds">Ce qui change dans l’appétit, les promenades et le poids.</span></button>
+      <button class="tile" type="button" data-cat="comida" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fdecd8" aria-hidden="true">🍖</span><span class="nm">Anneau des calories</span></span><span class="ftag free">Gratuit</span><span class="ds">Ce que ton animal a mangé aujourd’hui et ce qu’il reste, en comptant ce que les promenades ont brûlé.</span></button>
+      <button class="tile" type="button" data-cat="comida" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fdecd8" aria-hidden="true">🥣</span><span class="nm">Portion estimée</span></span><span class="ftag free">Gratuit</span><span class="ds">Combien servir de sa nourriture, d’après l’objectif du jour.</span></button>
+      <button class="tile" type="button" data-cat="comida" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fdecd8" aria-hidden="true">📦</span><span class="nm">Catalogue de nourriture</span></span><span class="ftag free">Gratuit</span><span class="ds">Nourritures et gâteries avec les calories de chacune.</span></button>
+      <button class="tile" type="button" data-cat="comida" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fdecd8" aria-hidden="true">⚖️</span><span class="nm">Pesée guidée</span></span><span class="ftag free">Gratuit</span><span class="ds">Les étapes pour peser ton animal dans tes bras ou sur la balance de la clinique.</span></button>
+      <button class="tile" type="button" data-cat="comida" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fdecd8" aria-hidden="true">🎯</span><span class="nm">Poids idéal estimé</span></span><span class="ftag free">Gratuit</span><span class="ds">D’après la condition corporelle de 1 à 9, avec le poids typique de la race pour comparer.</span></button>
+      <button class="tile" type="button" data-cat="comida" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fdecd8" aria-hidden="true">📉</span><span class="nm">Alerte de perte rapide</span></span><span class="ftag free">Gratuit</span><span class="ds">Un avis quand le poids baisse trop vite entre deux pesées.</span></button>
+      <button class="tile" type="button" data-cat="comida" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fdecd8" aria-hidden="true">💧</span><span class="nm">Eau en ml</span></span><span class="ftag free">Gratuit</span><span class="ds">Combien il a bu dans la journée, avec une alerte quand ça sort de l’ordinaire.</span></button>
+      <button class="tile" type="button" data-cat="comida" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fdecd8" aria-hidden="true">🥗</span><span class="nm">Plan alimentaire</span></span><span class="ftag plus">Toutou+</span><span class="ds">Un poids cible avec un rythme et un délai sûrs, revu à chaque pesée.</span></button>
+      <button class="tile" type="button" data-cat="comida" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fdecd8" aria-hidden="true">🔄</span><span class="nm">Transition alimentaire</span></span><span class="ftag plus">Toutou+</span><span class="ds">Sur 7 à 14 jours, avec la part de l’ancienne et de la nouvelle nourriture chaque jour.</span></button>
+      <button class="tile" type="button" data-cat="comida" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fdecd8" aria-hidden="true">📊</span><span class="nm">Analyse des calories</span></span><span class="ftag plus">Toutou+</span><span class="ds">Comment l’apport et la dépense ont évolué ces dernières semaines.</span></button>
+      <button class="tile" type="button" data-cat="passeio" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#e1effa" aria-hidden="true">🗺️</span><span class="nm">Promenade avec GPS</span></span><span class="ftag free">Gratuit</span><span class="ds">Le trajet sur la carte, la durée, la distance et la vitesse, avec les pipis et cacas marqués en chemin.</span></button>
+      <button class="tile" type="button" data-cat="passeio" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#e1effa" aria-hidden="true">🏝️</span><span class="nm">Activité en direct</span></span><span class="ftag free">Gratuit</span><span class="ds">La promenade en cours sur l’écran verrouillé et dans la Dynamic Island.</span></button>
+      <button class="tile" type="button" data-cat="passeio" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#e1effa" aria-hidden="true">📸</span><span class="nm">Promenade en story</span></span><span class="ftag free">Gratuit</span><span class="ds">Une image du trajet, prête à publier.</span></button>
+      <button class="tile" type="button" data-cat="passeio" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#e1effa" aria-hidden="true">☀️</span><span class="nm">Avis de chaleur</span></span><span class="ftag free">Gratuit</span><span class="ds">Quand il fait trop chaud pour sortir, Toutou te prévient.</span></button>
+      <button class="tile" type="button" data-cat="passeio" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#e1effa" aria-hidden="true">🏃</span><span class="nm">Objectif d’exercice</span></span><span class="ftag free">Gratuit</span><span class="ds">Combien de minutes par jour conviennent à sa race, son âge et son poids.</span></button>
+      <button class="tile" type="button" data-cat="passeio" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#e1effa" aria-hidden="true">🏆</span><span class="nm">Totaux et records</span></span><span class="ftag plus">Toutou+</span><span class="ds">La distance de la semaine, du mois et de l’année, et vos plus longues promenades.</span></button>
+      <button class="tile" type="button" data-cat="passeio" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#e1effa" aria-hidden="true">🌡️</span><span class="nm">Carte de chaleur</span></span><span class="ftag plus">Toutou+</span><span class="ds">Les chemins que vous empruntez le plus, sur une seule carte.</span></button>
+      <button class="tile" type="button" data-cat="passeio" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#e1effa" aria-hidden="true">🚴</span><span class="nm">Strava</span></span><span class="ftag plus">Toutou+</span><span class="ds">Les promenades vont directement dans ton compte Strava.</span></button>
+      <button class="tile" type="button" data-cat="saude" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fde4e8" aria-hidden="true">💉</span><span class="nm">Carnet de vaccins</span></span><span class="ftag free">Gratuit</span><span class="ds">Les doses données et les rappels des prochaines.</span></button>
+      <button class="tile" type="button" data-cat="saude" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fde4e8" aria-hidden="true">🪱</span><span class="nm">Vermifuges et antipuces</span></span><span class="ftag free">Gratuit</span><span class="ds">Avec l’intervalle de chaque produit et l’avis de la prochaine dose.</span></button>
+      <button class="tile" type="button" data-cat="saude" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fde4e8" aria-hidden="true">💊</span><span class="nm">Médicaments du jour</span></span><span class="ftag free">Gratuit</span><span class="ds">Les heures, les doses cochées d’un geste et ce qu’il reste à donner.</span></button>
+      <button class="tile" type="button" data-cat="saude" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fde4e8" aria-hidden="true">⚠️</span><span class="nm">Alertes santé</span></span><span class="ftag free">Gratuit</span><span class="ds">Quand quelque chose sort de l’ordinaire, comme des jours sans caca.</span></button>
+      <button class="tile" type="button" data-cat="saude" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fde4e8" aria-hidden="true">🩺</span><span class="nm">Visites chez le vétérinaire</span></span><span class="ftag free">Gratuit</span><span class="ds">Au calendrier, avec tes questions notées d’avance.</span></button>
+      <button class="tile" type="button" data-cat="saude" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fde4e8" aria-hidden="true">🍼</span><span class="nm">Croissance</span></span><span class="ftag free">Gratuit</span><span class="ds">Le poids du chiot ou du chaton sur la courbe de croissance.</span></button>
+      <button class="tile" type="button" data-cat="saude" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fde4e8" aria-hidden="true">🦴</span><span class="nm">Qualité de vie de l’aîné</span></span><span class="ftag free">Gratuit</span><span class="ds">Un bilan sur sept critères, de la douleur à la mobilité.</span></button>
+      <button class="tile" type="button" data-cat="saude" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fde4e8" aria-hidden="true">🛡️</span><span class="nm">Assurance santé</span></span><span class="ftag free">Gratuit</span><span class="ds">La police, la franchise, la limite annuelle et chaque réclamation.</span></button>
+      <button class="tile" type="button" data-cat="saude" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fde4e8" aria-hidden="true">😴</span><span class="nm">Respiration au repos</span></span><span class="ftag free">Gratuit</span><span class="ds">Compte les respirations pendant que ton animal dort et suis la moyenne.</span></button>
+      <button class="tile" type="button" data-cat="saude" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fde4e8" aria-hidden="true">🐜</span><span class="nm">Démangeaisons de 0 à 10</span></span><span class="ftag free">Gratuit</span><span class="ds">Une note par jour pour voir si les démangeaisons diminuent.</span></button>
+      <button class="tile" type="button" data-cat="saude" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fde4e8" aria-hidden="true">🔬</span><span class="nm">Sources scientifiques</span></span><span class="ftag free">Gratuit</span><span class="ds">D’où vient chaque estimation que l’app affiche.</span></button>
+      <button class="tile" type="button" data-cat="saude" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fde4e8" aria-hidden="true">🎧</span><span class="nm">Visite complète</span></span><span class="ftag plus">Toutou+</span><span class="ds">Un résumé avant, l’enregistrement transcrit sur ton appareil pendant et des rappels de ce qui a été convenu après.</span></button>
+      <button class="tile" type="button" data-cat="saude" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fde4e8" aria-hidden="true">📏</span><span class="nm">Poids adulte</span></span><span class="ftag plus">Toutou+</span><span class="ds">Une estimation du poids qu’aura le chiot ou le chaton une fois adulte.</span></button>
+      <button class="tile" type="button" data-cat="saude" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fde4e8" aria-hidden="true">🧓</span><span class="nm">Évolution de l’aîné</span></span><span class="ftag plus">Toutou+</span><span class="ds">Comment la qualité de vie change d’un bilan à l’autre.</span></button>
+      <button class="tile" type="button" data-cat="saude" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fde4e8" aria-hidden="true">💰</span><span class="nm">Dépenses d’assurance</span></span><span class="ftag plus">Toutou+</span><span class="ds">Mois par mois, ce que tu as dépensé et ce qui est revenu.</span></button>
+      <button class="tile" type="button" data-cat="saude" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fde4e8" aria-hidden="true">📄</span><span class="nm">Carnet en PDF</span></span><span class="ftag plus">Toutou+</span><span class="ds">Le carnet de vaccins en PDF, pour la garderie, la pension ou le voyage.</span></button>
+      <button class="tile" type="button" data-cat="saude" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fde4e8" aria-hidden="true">📋</span><span class="nm">Rapport pour le vétérinaire</span></span><span class="ftag plus">Toutou+</span><span class="ds">Un PDF avec tout ce qui s’est passé depuis la dernière visite.</span></button>
+      <button class="tile" type="button" data-cat="familia" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#ece6fb" aria-hidden="true">👨‍👩‍👧</span><span class="nm">Partager l’animal</span></span><span class="ftag plus">Toutou+</span><span class="ds">Ceux qui s’en occupent avec toi notent dans le même profil, et les invités ne paient pas.</span></button>
+      <button class="tile" type="button" data-cat="familia" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#ece6fb" aria-hidden="true">🏠</span><span class="nm">Garde partagée</span></span><span class="ftag plus">Toutou+</span><span class="ds">L’horaire des deux maisons, les échanges avec une liste et les rappels pour qui a l’animal.</span></button>
+      <button class="tile" type="button" data-cat="familia" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#ece6fb" aria-hidden="true">✍️</span><span class="nm">Qui a fait quoi</span></span><span class="ftag plus">Toutou+</span><span class="ds">Chaque note montre qui a donné le repas ou fait la promenade.</span></button>
+      <button class="tile" type="button" data-cat="petshop" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#e3f6f9" aria-hidden="true">✂️</span><span class="nm">Bain, coupe et griffes</span></span><span class="ftag free">Gratuit</span><span class="ds">Les soins au calendrier, avec la fréquence suggérée pour la race.</span></button>
+      <button class="tile" type="button" data-cat="petshop" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#e3f6f9" aria-hidden="true">🪥</span><span class="nm">Hygiène</span></span><span class="ftag free">Gratuit</span><span class="ds">Les dents, les oreilles et le pelage, avec un rappel au choix.</span></button>
+      <button class="tile" type="button" data-cat="extras" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#f3eedf" aria-hidden="true">🛂</span><span class="nm">Passeport et tampons</span></span><span class="ftag free">Gratuit</span><span class="ds">Les réussites de ton animal deviennent des tampons dans son passeport.</span></button>
+      <button class="tile" type="button" data-cat="extras" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#f3eedf" aria-hidden="true">🕊️</span><span class="nm">Mémorial</span></span><span class="ftag free">Gratuit</span><span class="ds">Les souvenirs de ton animal, gardés avec tendresse.</span></button>
+      <button class="tile" type="button" data-cat="extras" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#f3eedf" aria-hidden="true">✈️</span><span class="nm">Fonctionne hors ligne</span></span><span class="ftag free">Gratuit</span><span class="ds">Tout reste sur ton téléphone, sans Internet ni compte.</span></button>
+      <button class="tile" type="button" data-cat="extras" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#f3eedf" aria-hidden="true">📆</span><span class="nm">Calendrier de l’appareil</span></span><span class="ftag free">Gratuit</span><span class="ds">Les visites et les soins apparaissent dans ton agenda.</span></button>
+      <button class="tile" type="button" data-cat="extras" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#f3eedf" aria-hidden="true">💾</span><span class="nm">Sauvegarde</span></span><span class="ftag free">Gratuit</span><span class="ds">Un fichier avec toutes tes données, à garder où tu veux.</span></button>
+      <button class="tile" type="button" data-cat="extras" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#f3eedf" aria-hidden="true">💻</span><span class="nm">iPad</span></span><span class="ftag free">Gratuit</span><span class="ds">Des colonnes, la barre d’onglets en haut et des raccourcis clavier.</span></button>
+    </div>
+    <button class="btn btn-accent wall-more" id="wall-more" type="button">Voir les 58 fonctions</button>
+  </div>
+</section>
+
+<section class="showcase" style="padding-top:24px">
   <div class="wrap">
     <div class="section-head">
-      <p class="eyebrow">Fonctions</p>
-      <h2>Tout ce qui compte dans la journée de ton animal</h2>
-      <p>Toutou répond aux questions de tous les jours : a-t-il mangé ? Est-elle sortie ? A-t-il eu son médicament ? Le poids est-il correct ?</p>
+      <p class="eyebrow">De près</p>
+      <h2>Six raisons de commencer aujourd’hui</h2>
     </div>
 
     <article class="feature">
       <div class="phone"><img src="/img/fr/diary.webp" alt="Le Journal de Toutou avec les promenades, pipis, cacas, repas, médicament, eau, jeu et gâterie du jour, dans l’ordre" width="598" height="1300" loading="lazy"></div>
       <div class="text">
-        <h3>Toute la journée sur une ligne du temps</h3>
-        <p>Promenades, repas, eau, jeux, gâteries, pipis et cacas se notent d’un seul geste. Le Journal montre tout dans l’ordre, et le calendrier te mène à n’importe quel jour passé.</p>
-        <ul>
-          <li>Filtres pour l’alimentation, les besoins et la santé</li>
-          <li>Consistance des selles, quantités de nourriture et notes</li>
-        </ul>
+        <h3>A-t-il mangé ? Est-il sorti ? Tout est dans le Journal.</h3>
+        <p>Repas, eau, pipi, caca, médicament et jeu se notent d’un geste, et toute la famille voit la journée de l’animal sur la même ligne du temps.</p>
+        <ul><li>Widgets, Siri et raccourcis pour noter sans ouvrir l’app</li><li>Des rappels à la bonne heure et une série pour garder le rythme</li></ul>
       </div>
       <img class="pose" src="/img/mia-litter.webp" alt="" width="420" height="289" loading="lazy">
     </article>
@@ -103,211 +181,161 @@
     <article class="feature">
       <div class="phone"><img src="/img/fr/walk.webp" alt="Une promenade en cours, avec le trajet sur la carte, la durée, la distance et la vitesse moyenne" width="598" height="1300" loading="lazy"></div>
       <div class="text">
-        <h3>Promenades avec carte, durée et distance</h3>
-        <p>Lance une promenade et Toutou trace le trajet par GPS, avec la distance parcourue et la vitesse moyenne. Les pipis et les cacas en chemin se notent sur place.</p>
-        <ul>
-          <li>La localisation sert seulement pendant une promenade que tu lances</li>
-          <li>Les minutes de promenade comptent pour l’objectif d’exercice</li>
-        </ul>
+        <h3>Promenades avec carte, records et carte de chaleur</h3>
+        <p>Le GPS trace le trajet, l’activité en direct suit la promenade sur l’écran verrouillé et, à la fin, tu as une image prête pour ta story. Avec Toutou+, tu vois les totaux de la semaine, les records et les endroits où vous marchez le plus.</p>
+        <ul><li>Un avis de chaleur avant de sortir avec ton animal</li><li>Les promenades vont sur Strava, si tu veux</li></ul>
       </div>
       <img class="pose" src="/img/max-playful.webp" alt="" width="400" height="393" loading="lazy">
     </article>
 
     <article class="feature">
-      <div class="phone"><img src="/img/fr/home.webp" alt="Les anneaux de calories et d’exercice sur l’écran d’accueil de Toutou" width="598" height="1300" loading="lazy"></div>
+      <div class="phone"><img src="/img/fr/fr-diet-plan.webp" alt="Le plan de perte de poids de Bento, de 33,4 à 30 kg, avec environ 1 293 kcal par jour et la date d’échéance" width="598" height="1300" loading="lazy"></div>
       <div class="text">
-        <h3>Combien manger, combien bouger</h3>
-        <p>À partir du poids et de la routine de ton animal, Toutou estime un objectif quotidien de calories et montre ce qui a été mangé, en tenant compte de l’énergie dépensée en promenade. Il suggère aussi une plage d’exercice adaptée.</p>
-        <ul>
-          <li>Un catalogue de nourritures avec les calories de chacune</li>
-          <li>Une série de jours dans l’objectif, pour garder le rythme</li>
-        </ul>
+        <h3>Combien servir, calcul compris <span class="plusbadge">Toutou+ pour le plan</span></h3>
+        <p>L’anneau des calories montre ce que ton animal a mangé et ce que les promenades ont brûlé. Quand le poids demande de l’attention, le plan alimentaire fixe un objectif avec un rythme et un délai sûrs.</p>
+        <ul><li>Un catalogue de nourriture avec les calories de chacune</li><li>Une alerte quand le poids baisse trop vite</li></ul>
       </div>
       <img class="pose" src="/img/mia-hungry.webp" alt="" width="401" height="420" loading="lazy">
     </article>
 
     <article class="feature">
-      <div class="phone"><img src="/img/fr/weight.webp" alt="Le graphique de poids de Toutou, avec la condition corporelle, le poids idéal estimé et le poids typique de la race" width="598" height="1300" loading="lazy"></div>
+      <ol class="visit"><li><span class="em" aria-hidden="true">📝</span><div><b>Avant</b><span>Un résumé de tout depuis la dernière visite</span></div></li><li><span class="em" aria-hidden="true">🎙️</span><div><b>Pendant</b><span>La conversation enregistrée et transcrite sur ton téléphone</span></div></li><li><span class="em" aria-hidden="true">⏰</span><div><b>Après</b><span>Ce qui a été convenu devient un rappel</span></div></li></ol>
       <div class="text">
-        <h3>Le poids et la condition corporelle sous contrôle</h3>
-        <p>Suis l’historique du poids sur un graphique, évalue la condition corporelle sur une échelle de 1 à 9 et vois une estimation du poids idéal. Au besoin, Toutou+ établit un plan pour perdre ou prendre du poids à un rythme et dans un délai sûrs.</p>
-        <p class="more"><a class="btn btn-primary" href="/fr/diete/">Découvrir le plan alimentaire</a></p>
+        <h3>Arrive chez le vétérinaire en sachant quoi demander <span class="plusbadge">Toutou+</span></h3>
+        <p>Avant, un résumé de tout depuis la dernière visite. Pendant, la conversation enregistrée et transcrite sur ton téléphone. Après, ce qui a été convenu devient un rappel.</p>
+        <ul><li>Les questions notées d’avance, gratuitement</li><li>L’enregistrement ne quitte jamais ton appareil</li></ul>
       </div>
-      <img class="pose" src="/img/max-standing.webp" alt="" width="400" height="394" loading="lazy">
-    </article>
-
-    <article class="feature">
-      <div class="phone"><img src="/img/fr/insurance.webp" alt="L’écran d’assurance de Toutou, avec le graphique mensuel des dépenses et des remboursements, la franchise et le plafond annuel" width="598" height="1300" loading="lazy"></div>
-      <div class="text">
-        <h3>Ton assurance pour animaux, bien organisée</h3>
-        <p>Ajoute ta police avec la franchise, le plafond annuel et ce qui est couvert, puis inscris chaque réclamation avec ce que tu as payé et ce qui t’a été remboursé. Toutou+ montre mois par mois ce que tu as dépensé et ce qui est revenu, et te prévient avant le renouvellement et avant la fin du délai de réclamation.</p>
-        <ul>
-          <li>La franchise et le plafond annuel toujours sous les yeux</li>
-          <li>Les réclamations en attente, payées et refusées au même endroit</li>
-        </ul>
-      </div>
-      <img class="pose" src="/img/max-sniffing.webp" alt="" width="400" height="399" loading="lazy">
     </article>
 
     <article class="feature">
       <div class="phone"><img src="/img/fr/custody-home.webp" alt="L’écran d’accueil de Toutou avec la carte de la garde : l’animal est avec toi jusqu’à demain 18 h et la semaine s’affiche aux couleurs de chaque maison" width="598" height="1300" loading="lazy"></div>
       <div class="text">
-        <h3>La garde partagée entre deux maisons</h3>
-        <p>Quand ton animal vit entre ta maison et celle d’une autre personne, le Toutou+ garde l’horaire que vous avez convenu, rappelle chaque échange avec la liste de ce qui part avec lui et envoie les rappels de repas et de médicaments à la maison où il se trouve. Une maison s’abonne, et l’autre profite de tout sans payer.</p>
-        <p class="more"><a class="btn btn-primary" href="/fr/garde-partagee/">Découvrir la garde partagée</a></p>
+        <h3>Deux maisons, un animal et aucune confusion <span class="plusbadge">Toutou+</span></h3>
+        <p>L’horaire que vous avez convenu, la liste de ce qui part à chaque échange et les rappels envoyés à qui a l’animal. Une maison s’abonne et l’autre profite de tout sans payer.</p>
+        <ul><li>Les invités entrent gratuitement</li></ul>
+        <p class="more"><a class="btn btn-primary" href="/fr/garde-partagee/">Découvre la garde partagée</a></p>
       </div>
+      <img class="pose" src="/img/max-sniffing.webp" alt="" width="400" height="399" loading="lazy">
     </article>
 
-    <div class="grid" style="margin-top:40px">
-      <div class="card">
-        <div class="ico" style="background:#af52de"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="8" rx="4" transform="rotate(-45 12 12)"/><path d="m8.5 8.5 7 7"/></svg></div>
-        <h3>Médicaments et rappels</h3>
-        <p>Fixe l’horaire de chaque médicament, reçois un rappel au bon moment et coche chaque dose d’un geste.</p>
-        <p class="badges"><span class="badge">Gratuit</span></p>
+    <article class="feature">
+      <div class="phone"><img src="/img/fr/fr-diet-trends.webp" alt="Les tendances de Bento : 8 semaines sur 13 dans l’objectif et un poids en baisse de 0,7 kg en 3 mois, vers le poids idéal estimé" width="598" height="1300" loading="lazy"></div>
+      <div class="text">
+        <h3>Vois le changement avant qu’il devienne un problème <span class="plusbadge">Toutou+</span></h3>
+        <p>Les tendances croisent des semaines de notes et montrent ce qui change dans l’appétit, les promenades et le poids. Le rapport PDF apporte tout ça au vétérinaire.</p>
+        <figure class="chart" role="img" aria-label="Exemple de graphique : les minutes de promenade par semaine baissent pendant que les calories montent">
+          <p class="ct">Promenades × calories, 8 dernières semaines</p>
+          <p class="cs">Exemple avec des données fictives</p>
+          <svg viewBox="0 0 420 150" aria-hidden="true">
+            <g class="grid" stroke-width="1"><line x1="30" y1="20" x2="410" y2="20"/><line x1="30" y1="60" x2="410" y2="60"/><line x1="30" y1="100" x2="410" y2="100"/><line x1="30" y1="130" x2="410" y2="130"/></g>
+            <g fill="#00776f" opacity=".85"><rect x="40" y="38" width="30" height="92" rx="5"/><rect x="87" y="42" width="30" height="88" rx="5"/><rect x="134" y="36" width="30" height="94" rx="5"/><rect x="181" y="50" width="30" height="80" rx="5"/><rect x="228" y="62" width="30" height="68" rx="5"/><rect x="275" y="70" width="30" height="60" rx="5"/><rect x="322" y="80" width="30" height="50" rx="5"/><rect x="369" y="84" width="30" height="46" rx="5"/></g>
+            <polyline fill="none" stroke="#d6a548" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" points="55,92 102,90 149,93 196,84 243,74 290,66 337,58 384,50"/>
+            <circle cx="384" cy="50" r="5" fill="#d6a548"/>
+            <g font-size="11" text-anchor="middle"><text x="55" y="146">S1</text><text x="149" y="146">S3</text><text x="243" y="146">S5</text><text x="384" y="146">S8</text></g>
+          </svg>
+          <p class="legend"><span><i style="background:#00776f"></i>Minutes de promenade</span><span><i style="background:#d6a548"></i>Calories du jour</span></p>
+        </figure>
       </div>
-      <div class="card">
-        <div class="ico" style="background:#30b0c7"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 2 4 4M17 7l3-3M19 9 8.7 19.3a2.4 2.4 0 0 1-3.4 0l-.6-.6a2.4 2.4 0 0 1 0-3.4L15 5M9 11l4 4M5 19l-3 3M14 4l6 6"/></svg></div>
-        <h3>Vaccins et vermifuges</h3>
-        <p>Un carnet numérique des doses données et des rappels pour les prochaines.</p>
-        <p class="badges"><span class="badge">Gratuit</span></p>
-      </div>
-      <div class="card">
-        <div class="ico" style="background:#34c759"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><circle cx="17.5" cy="9" r="2.5"/><path d="M16 14.2a5 5 0 0 1 6 4.8"/></svg></div>
-        <h3>Soins en famille</h3>
-        <p>Tous ceux qui s’occupent de ton animal notent repas, promenades et médicaments au même endroit. <a href="/fr/famille/">Voir comment ça marche</a>.</p>
-        <p class="badges"><span class="badge plus">Toutou+</span></p>
-      </div>
-      <div class="card">
-        <div class="ico" style="background:#00776f"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg></div>
-        <h3>Tes données, sur ton appareil</h3>
-        <p>Tout est gardé sur ton téléphone et fonctionne sans Internet. Un compte sert seulement à partager.</p>
-        <p class="badges"><span class="badge">Gratuit</span></p>
-      </div>
-      <div class="card">
-        <div class="ico" style="background:#ff9500"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 17v4M8 21h8"/></svg></div>
-        <h3>Prêt pour la visite chez le vétérinaire</h3>
-        <p>Note tes questions avant le rendez-vous. Avec Toutou+, tu as aussi un résumé depuis la dernière visite et l’enregistrement de la consultation, transcrit sur ton appareil.</p>
-        <p class="badges"><span class="badge plus">Toutou+</span></p>
-      </div>
-      <div class="card">
-        <div class="ico" style="background:#5856d6"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 6-6"/></svg></div>
-        <h3>Chiots et chatons qui grandissent</h3>
-        <p>Suis le poids de ton petit sur sa courbe de croissance, et Toutou+ estime son poids adulte.</p>
-        <p class="badges"><span class="badge plus">Toutou+</span></p>
-      </div>
-      <div class="card">
-        <div class="ico" style="background:#ff2d55"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 12 5.5 5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></svg></div>
-        <h3>La qualité de vie des aînés</h3>
-        <p>Un bilan régulier sur sept critères, de la douleur à la mobilité, pour en parler avec le vétérinaire. Toutou+ en montre l’évolution dans le temps.</p>
-        <p class="badges"><span class="badge plus">Toutou+</span></p>
-      </div>
-      <div class="card">
-        <div class="ico" style="background:#a2845e"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4 3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></svg></div>
-        <h3>Changer de nourriture en douceur</h3>
-        <p>Avec Toutou+, une transition de 7 à 14 jours t’indique chaque jour la part de l’ancienne et de la nouvelle nourriture, avec un rappel le matin.</p>
-        <p class="badges"><span class="badge plus">Toutou+</span></p>
-      </div>
-    </div>
+    </article>
   </div>
 </section>
 
-<section id="mascots" class="mascots">
+<section class="day">
   <div class="wrap">
-    <picture>
-      <source srcset="/img/logo-max-mia-dark.png" media="(prefers-color-scheme: dark)">
-      <img src="/img/logo-max-mia.png" alt="Le logo de Toutou entre Max, un bichon maltais, et Mia, une chatte tigrée" width="1231" height="360" loading="lazy">
-    </picture>
-    <p class="eyebrow">Mascottes</p>
-    <h2>Max ou Mia : qui t’accompagne ?</h2>
-    <p>Choisis ta mascotte au premier écran et change-la quand tu veux dans les Réglages. Ton choix apparaît partout dans l’app, dans les conseils, les célébrations et l’écran de chargement, et même l’icône de Toutou sur l’écran d’accueil change avec lui.</p>
-  </div>
-</section>
-
-<section id="testing" class="test">
-  <div class="wrap">
-    <div class="test-head">
     <div class="section-head">
-      <p class="eyebrow">Test fermé</p>
-      <h2>Aide-nous à bâtir Toutou</h2>
-      <p>Toutou est en test fermé sur Android et iPhone au Canada et au Brésil. Participe, utilise l’app dans la routine de ton animal et dis-nous ce que tu en penses : chaque suggestion aide à le préparer pour le lancement.</p>
+      <p class="eyebrow">Une journée avec Toutou</p>
+      <h2>Du premier repas au dernier pipi</h2>
+      <p>Voilà comment l’app s’intègre à la routine, sans que tu aies à te souvenir de rien.</p>
     </div>
-      <img class="pose" src="/img/max-builder.webp" alt="" width="400" height="470" loading="lazy">
-    </div>
-    <ol class="steps">
-      <li>
-        <h3>Rejoins le groupe des testeurs</h3>
-        <p>Ouvre le groupe Google et touche <strong>Rejoindre le groupe</strong>. Google Play s’en sert pour donner l’accès au test.</p>
-        <a class="btn btn-accent" href="https://groups.google.com/g/toutou-testers" target="_blank" rel="noopener">Rejoindre le groupe</a>
-      </li>
-      <li>
-        <h3>Accepte l’invitation au test</h3>
-        <p>Avec le même compte Google, ouvre la page du test et touche <strong>Devenir testeur</strong>.</p>
-        <a class="btn btn-accent" href="https://play.google.com/apps/testing/com.wiltonpelicari.petdia" target="_blank" rel="noopener">Devenir testeur</a>
-      </li>
-      <li>
-        <h3>Installe-le depuis Google Play</h3>
-        <p>C’est tout ! Télécharge Toutou sur Google Play comme n’importe quelle app. <strong>Après l’invitation acceptée, l’accès peut prendre jusqu’à 10 minutes :</strong> si l’app n’apparaît pas encore, attends un peu et réessaie.</p>
-        <a class="btn btn-accent" href="https://play.google.com/store/apps/details?id=com.wiltonpelicari.petdia" target="_blank" rel="noopener">Disponible sur Google Play</a>
-      </li>
+    <ol class="timeline">
+      <li class="moment"><span class="hr">7 h 10</span><div class="card"><b>Déjeuner</b><p>Tu touches Repas, et l’anneau des calories montre déjà ce qu’il reste pour la journée.</p><p class="used">Notes · Calories</p></div></li>
+      <li class="moment"><span class="hr">8 h</span><div class="card"><b>L’heure du médicament</b><p>Le rappel arrive, tu coches la dose sur place et la personne qui partage l’animal avec toi est au courant.</p><p class="used">Rappels · Famille</p></div></li>
+      <li class="moment"><span class="hr">12 h 30</span><div class="card"><b>Qui est à la maison ?</b><p>Le widget montre si l’animal a mangé et s’il est sorti, sans ouvrir l’app.</p><p class="used">Widgets</p></div></li>
+      <li class="moment"><span class="hr">17 h 40</span><div class="card"><b>La promenade du soir</b><p>L’avis de chaleur suggère d’attendre que le soleil baisse, puis le trajet s’affiche sur l’écran verrouillé.</p><p class="used">Chaleur · Activité en direct</p></div></li>
+      <li class="moment"><span class="hr">19 h</span><div class="card"><b>Jour de toilettage</b><p>Le bain est au calendrier, avec la fréquence suggérée pour la race.</p><p class="used">Toilettage</p></div></li>
+      <li class="moment"><span class="hr">22 h 15</span><div class="card"><b>Fin de journée</b><p>Le Journal ferme la journée, la série monte d’un cran et le résumé de la semaine est prêt.</p><p class="used">Journal · Semaine</p></div></li>
     </ol>
-    <p class="fine">Utilise le même compte Google aux trois étapes.</p>
+  </div>
+</section>
 
-    <div class="ios-box" id="iphone">
-      <p><strong>Sur iPhone ?</strong> Ouvre l’invitation sur ton iPhone et installe TestFlight, l’app gratuite d’Apple pour les bêtas. Touche ensuite <strong>Accepter</strong> et <strong>Installer</strong>. Les mises à jour de la bêta arrivent toutes seules.</p>
-      <a class="btn btn-accent" href="https://testflight.apple.com/join/RNKfaJAH" target="_blank" rel="noopener">Tester sur iPhone</a>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Et plus</p>
+      <h2>Des choses que tu n’attendais pas d’une app pour animaux</h2>
+    </div>
+    <div class="surprise">
+      <div class="sp"><div class="em" aria-hidden="true">🛂</div><h3>Un passeport avec des tampons</h3><p>Chaque réussite de ton animal devient un tampon dans son passeport.</p></div>
+      <div class="sp"><div class="em" aria-hidden="true">📸</div><h3>La promenade en story</h3><p>La carte de la promenade sort prête à publier, avec la distance et la durée.</p></div>
+      <div class="sp"><div class="em" aria-hidden="true">🌡️</div><h3>Avis de chaleur</h3><p>Quand l’asphalte est trop chaud, Toutou te prévient avant que tu sortes.</p></div>
+      <div class="sp"><div class="em" aria-hidden="true">⚖️</div><h3>Alerte de perte rapide</h3><p>Si le poids baisse trop vite entre deux pesées, tu le sais tout de suite.</p></div>
+      <div class="sp"><div class="em" aria-hidden="true">🎙️</div><h3>Sans ouvrir l’app</h3><p>Avec Siri, le bouton Action ou un widget, un pipi est noté en une seconde.</p></div>
+      <div class="sp"><div class="em" aria-hidden="true">🕊️</div><h3>Mémorial</h3><p>Le moment venu, les souvenirs de ton animal sont gardés avec tendresse.</p></div>
     </div>
   </div>
 </section>
 
-<section id="plans">
+<section id="plans" style="padding-top:24px">
   <div class="wrap">
     <div class="section-head">
       <p class="eyebrow">Formules</p>
-      <h2>Prendre soin de ton animal est gratuit, et Toutou+ réunit la famille</h2>
-      <p>Tout ce qu’il te faut pour noter et suivre ton animal sur ton téléphone est gratuit et sans publicité. Toutou+ réunit tous ceux qui s’en occupent dans le même journal et se sert de ce que vous notez pour bâtir un plan alimentaire, préparer la visite chez le vétérinaire et suivre ton animal pendant qu’il grandit ou vieillit.</p>
+      <h2>L’essentiel est gratuit, et le restera.</h2>
+      <p>Toutou+ est pour ceux qui partagent leur animal avec la famille ou qui veulent aller plus loin dans les données.</p>
     </div>
-    <div class="plans">
-      <div class="plan">
+    <div class="tplans">
+      <div class="tplan">
         <h3>Gratuit</h3>
-        <ul>
-          <li>Toutes les notes, les rappels et les objectifs de calories</li>
-          <li>Promenades avec carte, poids, vaccins et médicaments</li>
-          <li>Alertes santé, comme celle de perte de poids rapide</li>
-          <li>L’assurance avec ta police, tes garanties et tes réclamations</li>
-          <li>Rendez-vous chez le vétérinaire avec questions et notes, courbe de croissance et bilans de qualité de vie</li>
-          <li>Fonctionne sans compte et sans Internet</li>
-          <li>Aucune publicité</li>
-        </ul>
-        <div class="cost">
-          <p class="amount">0 $</p>
-          <p class="price">Pour toujours</p>
-        </div>
+        <p class="price"><b>0 $</b> pour toujours, sans publicité</p>
+        <ul><li>Note en un geste</li><li>Journal du jour</li><li>Rappels</li><li>Widgets</li><li>Anneau des calories</li><li>Portion estimée</li><li>Poids idéal estimé</li><li>Promenade avec GPS</li><li>Avis de chaleur</li><li>Carnet de vaccins</li><li>Médicaments du jour</li><li>Visites chez le vétérinaire</li><li>Assurance santé</li><li>Bain, coupe et griffes</li><li>Passeport et tampons</li><li>Plusieurs animaux</li><li><a href="#features">et 25 autres</a></li></ul>
       </div>
-      <div class="plan plus">
-        <span class="best">Pour la famille</span>
+      <div class="tplan plus">
         <h3>Toutou+</h3>
-        <ul>
-          <li>Ton animal partagé avec ceux qui s’en occupent, sur iPhone et Android, tout synchronisé</li>
-          <li>La <a href="/fr/garde-partagee/">garde partagée</a> entre deux maisons, avec l’horaire, les échanges et les rappels à la bonne maison</li>
-          <li>Un plan alimentaire avec un poids cible, la bonne portion chaque jour et un ajustement à chaque pesée</li>
-          <li>Les tendances sur 3, 6 et 12 mois et des prévisions tirées de ce que vous notez</li>
-          <li>Un rapport PDF avec le poids, l’alimentation, les vaccins et les médicaments, à apporter chez le vétérinaire</li>
-          <li>Pour la visite : un résumé depuis la dernière et l’enregistrement transcrit sur ton appareil</li>
-          <li>Une transition alimentaire jour par jour, le poids adulte estimé du chiot ou du chaton et l’évolution de la qualité de vie des aînés</li>
-          <li>Les promenades envoyées à Strava, les rappels de l’assurance et le graphique des dépenses et remboursements</li>
-          <li>Seule la personne qui invite paie : les autres gardiens de l’animal en profitent sans rien payer</li>
-        </ul>
-        <div class="cost">
-          <p class="amount">39,99 $<span class="per">/an</span></p>
-          <p class="or">ou 5,99 $/mois</p>
-          <p class="price">Les 7 premiers jours sont gratuits, sans carte.</p>
-        </div>
+        <p class="price"><b>39,99 $</b> par an ou 5,99 $ par mois</p>
+        <p class="price">7 jours gratuits, sans carte</p>
+        <ul><li>Partager l’animal</li><li>Garde partagée</li><li>Plan alimentaire</li><li>Tendances</li><li>Prévisions et habitudes</li><li>Visite complète</li><li>Totaux et records</li><li>Carte de chaleur</li><li>Rapport pour le vétérinaire</li><li>Strava</li><li>Tout ce qui est gratuit</li></ul>
       </div>
     </div>
+    <div class="promises"><div><b>Tes notes ne sont jamais verrouillées</b>Si tu arrêtes l’abonnement, tout ce que tu as noté reste là.</div><div><b>Une personne s’abonne, l’animal en profite</b>Tous ceux qui s’en occupent ont Toutou+ pour cet animal.</div><div><b>Aucune fenêtre d’achat</b>Tu vois Toutou+ quand c’est utile, et tu peux masquer les offres.</div></div>
   </div>
 </section>
 
-<section id="faq" style="padding-top:0">
+<section style="padding-top:24px">
+  <div class="wrap">
+    <div class="trust"><div><b>Sur ton appareil</b><p>Tout reste sur ton téléphone et fonctionne sans Internet.</p></div><div><b>Aucune publicité</b><p>Ni dans la version gratuite, ni dans Toutou+.</p></div><div><b>Avec des sources</b><p>Les estimations indiquent d’où elles viennent, et ton vétérinaire a le dernier mot.</p></div></div>
+  </div>
+</section>
+
+<section id="testing" style="padding-top:0">
+  <div class="wrap">
+    <div class="testbox">
+      <div><h3>Toutou est en test fermé</h3><p>Rejoins-le sur Android ou sur iPhone, utilise-le dans la routine de ton animal et dis-nous ce que tu en penses.</p></div>
+      <div class="ctas"><a class="btn btn-accent" href="#android">Tester sur Android</a><a class="btn btn-accent" href="https://testflight.apple.com/join/RNKfaJAH" target="_blank" rel="noopener">Tester sur iPhone</a></div>
+    </div>
+    <details class="android-steps" id="android">
+      <summary>Android, étape par étape</summary>
+      <ol class="steps">
+        <li>
+          <h3>Rejoins le groupe des testeurs</h3>
+          <p>Ouvre le groupe Google et touche <strong>Rejoindre le groupe</strong>. Google Play s’en sert pour donner l’accès au test.</p>
+          <a class="btn btn-accent" href="https://groups.google.com/g/toutou-testers" target="_blank" rel="noopener">Rejoindre le groupe</a>
+        </li>
+        <li>
+          <h3>Accepte l’invitation au test</h3>
+          <p>Avec le même compte Google, ouvre la page du test et touche <strong>Devenir testeur</strong>.</p>
+          <a class="btn btn-accent" href="https://play.google.com/apps/testing/com.wiltonpelicari.petdia" target="_blank" rel="noopener">Devenir testeur</a>
+        </li>
+        <li>
+          <h3>Installe-le depuis Google Play</h3>
+          <p>C’est tout ! Télécharge Toutou sur Google Play comme n’importe quelle app. <strong>Après l’invitation acceptée, l’accès peut prendre jusqu’à 10 minutes :</strong> si l’app n’apparaît pas encore, attends un peu et réessaie.</p>
+          <a class="btn btn-accent" href="https://play.google.com/store/apps/details?id=com.wiltonpelicari.petdia" target="_blank" rel="noopener">Disponible sur Google Play</a>
+        </li>
+      </ol>
+      <p class="fine"><strong>Sur iPhone ?</strong> Ouvre l’invitation sur ton iPhone et installe TestFlight, l’app gratuite d’Apple pour les bêtas. Touche ensuite <strong>Accepter</strong> et <strong>Installer</strong>. Les mises à jour de la bêta arrivent toutes seules.</p>
+    </details>
+  </div>
+</section>
+
+<section id="faq">
   <div class="wrap">
     <div class="section-head">
       <p class="eyebrow">FAQ</p>
@@ -315,43 +343,37 @@
     </div>
     <div class="faq">
       <details>
-        <summary>Toutou fonctionne-t-il aussi pour les chats ?</summary>
-        <p>Oui. Il a été pensé pour les chiens et les chats, et les objectifs de calories et de poids tiennent compte de l’espèce, de la race, de l’âge et de la taille de chaque animal. Et les amoureux des chats peuvent choisir Mia comme mascotte.</p>
+        <summary>Toutou fonctionne-t-il aussi pour les chats ?</summary>
+        <p>Oui. Il a été pensé pour les chiens et les chats, et les objectifs de calories et de poids tiennent compte de l’espèce, de la race, de l’âge et de la taille de chaque animal.</p>
       </details>
       <details>
-        <summary>Ai-je besoin d’un compte ?</summary>
+        <summary>Ai-je besoin d’un compte ?</summary>
         <p>Non. L’app fonctionne sans compte et sans Internet, avec tes données gardées sur ton appareil. Un compte (Google, Apple ou courriel) sert seulement à partager un animal avec d’autres personnes et à profiter des 7 jours gratuits de Toutou+.</p>
       </details>
       <details>
-        <summary>Puis-je ajouter plus d’un animal ?</summary>
+        <summary>Puis-je ajouter plus d’un animal ?</summary>
         <p>Oui. Chaque animal a son profil, son journal, ses objectifs et ses rappels, et on passe de l’un à l’autre d’un geste.</p>
       </details>
       <details>
-        <summary>Comment fonctionne le test fermé ?</summary>
-        <p>Sur Android, tu rejoins le groupe des testeurs, acceptes l’invitation sur Google Play et installes l’app comme d’habitude. Sur iPhone, il suffit d’ouvrir l’invitation TestFlight et d’installer. Pendant le test, Toutou reçoit souvent des mises à jour ; si quelque chose ne fonctionne pas comme prévu, écris à <a href="mailto:support@wiltonpelicari.com?subject=Toutou%20-%20B%C3%AAta">support@wiltonpelicari.com</a>.</p>
+        <summary>Comment fonctionne le test fermé ?</summary>
+        <p>Sur Android, tu rejoins le groupe des testeurs, acceptes l’invitation sur Google Play et installes l’app comme d’habitude. Sur iPhone, il suffit d’ouvrir l’invitation TestFlight et d’installer. Pendant le test, Toutou reçoit souvent des mises à jour ; si quelque chose ne fonctionne pas comme prévu, écris à <a href="mailto:support@wiltonpelicari.com?subject=Toutou%20-%20B%C3%AAta">support@wiltonpelicari.com</a>.</p>
       </details>
       <details>
-        <summary>Toutou est-il offert sur iPhone ?</summary>
+        <summary>Toutou est-il offert sur iPhone ?</summary>
         <p>Oui, en bêta. Ouvre l’<a href="https://testflight.apple.com/join/RNKfaJAH" target="_blank" rel="noopener">invitation TestFlight</a> sur ton iPhone et suis les étapes. Le lancement sur l’App Store viendra après le test.</p>
       </details>
       <details>
-        <summary>Quelles langues et unités sont offertes ?</summary>
-        <p>Français, anglais et portugais, avec le poids en livres ou en kilogrammes. Toutou est offert au Canada et au Brésil.</p>
-      </details>
-      <details>
-        <summary>Qu’arrive-t-il si j’annule Toutou+ ?</summary>
+        <summary>Qu’arrive-t-il si j’annule Toutou+ ?</summary>
         <p>Tu ne perds rien de ce que tu as noté. Ton animal cesse de se synchroniser avec la famille et chacun garde sa copie, alors que le plan alimentaire est mis en pause avec tout son historique et que les analyses redemandent Toutou+. Tu peux annuler en tout temps dans les réglages d’abonnement de l’App Store ou de Google Play, et Toutou+ reste actif jusqu’à la fin de la période déjà payée.</p>
       </details>
       <details>
-        <summary>Qu’arrive-t-il à mes données ?</summary>
+        <summary>Qu’arrive-t-il à mes données ?</summary>
         <p>Elles restent sur ton appareil et ne sont jamais vendues. Les détails sont dans la <a href="/fr/privacy/">politique de confidentialité</a>.</p>
       </details>
     </div>
-
     <div class="vet" style="margin-top:40px">
       <div class="vet-pets">
-        <img src="/img/max-peaceful.webp" alt="" width="420" height="234" loading="lazy">
-        <img src="/img/mia-peaceful.webp" alt="" width="420" height="266" loading="lazy">
+        <img src="/img/max-standing.webp" alt="" width="400" height="394" loading="lazy">
       </div>
       <p><strong>Toutou ne remplace pas ton vétérinaire.</strong> Les objectifs de calories, d’exercice et de poids sont des estimations pour aider au quotidien. Fais examiner ton animal régulièrement et suis toujours les conseils de ton vétérinaire.</p>
     </div>
@@ -360,12 +382,12 @@
 
 <section class="final">
   <div class="wrap">
-    <h2>Max et Mia sont bien organisés. Et ton animal ?</h2>
-    <p>Rejoins le test fermé et sois parmi les premiers à utiliser Toutou.</p>
+    <h2>Ton animal mérite une app à sa hauteur.</h2>
+    <p>Commence gratuitement, sans inscription, et note ta première promenade dès aujourd’hui.</p>
     <div class="ctas">
-      <a class="btn btn-primary" href="#testing">Bêta Android</a>
-      <a class="btn btn-ghost" href="https://testflight.apple.com/join/RNKfaJAH" target="_blank" rel="noopener">Bêta iPhone</a>
+      <a class="btn btn-primary" href="#testing">Je veux l’essayer</a>
     </div>
+    <div class="pets"><img src="/img/max-peaceful.webp" alt="" width="420" height="234" loading="lazy"><img src="/img/mia-peaceful.webp" alt="" width="420" height="266" loading="lazy"></div>
   </div>
 </section>
 </main>
